@@ -1,0 +1,40 @@
+/*942. Pattern 18
+Given an integer n. You need to recreate the pattern given below for any value of N. Let's say for N = 5, the pattern should look like as below:
+
+E 
+
+D E 
+
+C D E 
+
+B C D E 
+
+A B C D E
+
+Print the pattern in the function given to you.*/
+# include <bits/stdc++.h>
+using namespace std;
+void pattern18(char l){
+
+    for (char i = l; i>='A'; i--)
+    {
+        for (char j = i; j <= l; j++)
+        {
+            cout<<j;
+        }
+        cout<<endl;
+        
+        
+    }
+    
+
+
+}
+int main(){
+    char n;
+    cout<<"Enter the number : "<<endl;
+    cin>>n;
+    pattern18(n);
+
+    return 0;
+}
