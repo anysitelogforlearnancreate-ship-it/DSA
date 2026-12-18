@@ -1,0 +1,93 @@
+Since you have only observed List, Deque, and Stack operations, here are 3 beginner-friendly tasks to practice them.
+
+No solutions given — you will write the code yourself.
+
+## Task 1: List – Student Numbers
+
+Concepts: `push_back()`, `push_front()`, `emplace_back()`, `pop_back()`, `pop_front()`
+
+Easy
+
+Problem Statement:
+
+Create a `list<int>` and perform the following operations:
+
+1. Insert `10` at the back using `push_back()`.
+2. Insert `20` at the back using `emplace_back()`.
+3. Insert `5` at the front using `push_front()`.
+4. Insert `1` at the front using `emplace_front()`.
+5. Remove the last element using `pop_back()`.
+6. Remove the first element using `pop_front()`.
+7. Print all remaining elements.
+
+Expected Output:
+
+```
+5 10
+```
+
+## Task 2: Deque – Number Operations
+
+Concepts: `push_back()`, `emplace_back()`, `push_front()`, `emplace_front()`, `pop_back()`, `pop_front()`, `front()`, `back()`
+
+Easy
+
+Problem Statement:
+
+Create a `deque<int>` and perform the following operations:
+
+1. Insert `10` at the back.
+2. Insert `20` at the back.
+3. Insert `5` at the front.
+4. Insert `1` at the front.
+5. Remove the last element.
+6. Remove the first element.
+7. Print the front element.
+8. Print the back element.
+
+Expected Output:
+
+```
+Front: 5
+Back: 10
+```
+
+## Task 3: Stack – Plate Arrangement
+
+Concepts: `push()`, `emplace()`, `top()`, `pop()`, `size()`, `empty()`
+
+Easy
+
+Problem Statement:
+
+Create a `stack<int>` and perform the following operations:
+
+1. Insert `10` using `push()`.
+2. Insert `20` using `push()`.
+3. Insert `30` using `push()`.
+4. Insert `40` using `emplace()`.
+5. Print the top element.
+6. Remove the top element.
+7. Print the new top element.
+8. Print the size of the stack.
+9. Check whether the stack is empty.
+
+Expected Output:
+
+```
+Top: 40
+Top after pop: 30
+Size: 3
+Empty: 0
+```
+
+### How we will practice
+
+Start with Task 1 (List). Write your code and send it to me.
+
+I will:
+
+- Check your code.
+- Correct errors step by step.
+- Explain only the mistakes.
+- Give you the next task after you complete it.

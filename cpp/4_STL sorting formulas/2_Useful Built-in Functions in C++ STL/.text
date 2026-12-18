@@ -1,0 +1,11 @@
+Function	One-line meaning
+__builtin_popcount()	Counts the number of set bits (1s) in an integer's binary representation.
+__builtin_popcountll()	Counts the number of set bits (1s) in a long long integer's binary representation.
+next_permutation()	Generates the next possible arrangement of elements in lexicographical order.
+max_element()	Returns an iterator pointing to the maximum element in a given range.
+
+Easy way to remember:
+- popcount → Count 1s.
+- popcountll → Count 1s in a large integer.
+- next_permutation → Next arrangement.
+- max_element → Largest element.

@@ -1,0 +1,20 @@
+2. Stack in C++ STL
+Display one element:
+cout << st.top();  // Top element
+
+
+Display all elements:
+
+Stack does not support direct iteration or begin() / end().
+
+Use a temporary copy:
+stack<int> temp = st;
+
+while (!temp.empty())
+{
+    cout << temp.top() << " ";
+    temp.pop();
+}
+
+
+Note: This displays elements from top to bottom without changing the original stack.

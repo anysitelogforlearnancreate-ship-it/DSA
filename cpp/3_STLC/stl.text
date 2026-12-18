@@ -1,0 +1,61 @@
+**C++ STL** stands for **Standard Template Library**. It’s a collection of ready-made, reusable C++ components for storing data, manipulating it, and performing common algorithms.
+
+Think of STL as a toolbox that saves you from implementing things like dynamic arrays, sorting, stacks, and queues yourself.
+
+### Main parts of STL
+
+1. **Containers** — store data.
+
+   * `vector` → dynamic array
+   * `list` → doubly linked list
+   * `set` → unique sorted values
+   * `map` → key-value pairs
+   * `stack` → LIFO structure
+   * `queue` → FIFO structure
+
+2. **Algorithms** — perform operations on data.
+
+   * `sort()`
+   * `find()`
+   * `reverse()`
+   * `count()`
+   * `binary_search()`
+
+3. **Iterators** — let you move through elements in containers. They work somewhat like pointers.
+
+For example:
+
+```cpp
+#include <iostream>
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+int main() {
+    vector<int> nums = {5, 2, 8, 1, 3};
+
+    sort(nums.begin(), nums.end());
+
+    for (int x : nums) {
+        cout << x << " ";
+    }
+}
+```
+
+Output:
+
+```text
+1 2 3 5 8
+```
+
+Here, `vector` is an STL container and `sort()` is an STL algorithm. `nums.begin()` and `nums.end()` provide iterators that tell `sort()` which range to sort.
+
+A useful mental model is:
+
+**STL = Containers + Algorithms + Iterators (+ other utilities)**
+
+If you're learning C++ for **DSA or competitive programming**, STL is especially important because `vector`, `map`, `set`, `priority_queue`, `sort`, and related tools can drastically reduce how much code you need to write.
+
+
+
+upper an lower bound remains in the stl to understand ...

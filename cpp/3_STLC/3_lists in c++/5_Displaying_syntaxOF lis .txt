@@ -1,0 +1,18 @@
+List in C++ STL
+1. Display one element:
+cout << ls.front();  // First element
+cout << ls.back();   // Last element
+
+
+2. Display all elements using iterator:
+for (list<int>::iterator it = ls.begin(); it != ls.end(); it++)
+{
+    cout << *it << " ";
+}
+
+
+3. Display all elements using range-based for loop:
+for (auto it : ls)
+{
+    cout << it << " ";
+}

@@ -1,0 +1,25 @@
+1. Deque in C++ STL
+Display one element:
+cout << dq.front();  // First element
+cout << dq.back();   // Last element
+
+
+Display all elements (normal order):
+for (auto it : dq)
+{
+    cout << it << " ";
+}
+
+
+Display all elements (using iterator):
+for (deque<int>::iterator it = dq.begin(); it != dq.end(); it++)
+{
+    cout << *it << " ";
+}
+
+
+Display all elements (reverse order):
+for (auto it = dq.rbegin(); it != dq.rend(); it++)
+{
+    cout << *it << " ";
+}

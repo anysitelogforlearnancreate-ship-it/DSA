@@ -1,0 +1,11 @@
+No.	Problem	Difficulty
+1	Reverse an Array	                 
+2	Find Maximum and Minimum	                 
+3	Second Largest Element	                 
+4	Check if Array Is Sorted	                 
+5	Linear Search	                 
+6	Move Zeroes	                 
+7	Contains Duplicate	                 
+8	Two Sum (Brute Force)	                 
+9	Pair Sum	                 
+10	Rotate Array	                y

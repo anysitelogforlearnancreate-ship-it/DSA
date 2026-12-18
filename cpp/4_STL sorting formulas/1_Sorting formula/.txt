@@ -1,0 +1,23 @@
+Heading: sort() Function in C++ STL
+
+The sort() function is used to arrange elements in a particular order (ascending by default).
+Syntax	Meaning
+sort(v.begin(), v.end());	Sorts all vector elements in ascending order.
+sort(arr + 1, arr + 5);	Sorts array elements from index 1 to index 4.
+sort(p, p + 3, comp);	Sorts 3 elements using a custom comparator function comp.
+sort(arr, arr + n);	Sorts the entire array of n elements in ascending order.
+
+Easy way to remember:
+- begin(), end() → Sort the entire vector.
+- arr + 1, arr + 5 → Sort a specific array range.
+- comp → Sort using custom conditions.
+- arr, arr + n → Sort the entire array.
+Important: sort() uses a half-open range: the starting position is included, but the ending position is excluded.
+
+Default sorting is in ascending order.
+
+For descending order:
+sort(v.begin(), v.end(), greater<int>());
+
+
+One-line notebook definition: sort() is an STL function used to arrange elements in ascending, descending, or custom order.
